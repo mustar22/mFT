@@ -153,7 +153,7 @@ mFT runs on my own template, written from scratch, for people who want a wider t
 ### Cons
 
 - NULU only. Tested on PC, Quest is untested.
-- Native only (VRChat's built-in FT).
+- Native (VRChat's built-in FT) is recommended. Classic is there too, but it uses 153 / 173 / 173 synced bits.
 - Calibration and Tune are saved, but Reset Avatar puts them back to default.
 - If a NULU update changes her face mesh, an updated version is needed.
 
@@ -163,7 +163,7 @@ NULU 1.0 / 1.01, VRChat SDK (3.10.6 or newer), VRCFT (Steam version, main or bet
 
 ### Technical details
 
-- How cost was measured: her FX against the built one in Unity, fastest of repeated 10-frame runs (2026-11-27). Noise is about 15%.
+- How cost was measured: her FX against the built one in Unity, fastest of repeated 10-frame runs (2026-11-28). Noise is about 15%.
 - Face mesh 10,914 verts. Checked on NULU 1.0 and 1.01.
 - Zero delta normals, so her face shading stays clean.
 - Tongue: the poses of 4 bones, baked. Sideways is the out pose plus a direction difference, so the tongue never pulls back in on the way.
@@ -228,7 +228,7 @@ mFT はゼロから作った独自テンプレートで、より幅広いツー�
 ### 弱点
 
 - NULU専用。PC で確認、Quest は未検証。
-- ネイティブ専用 (VRChat 本体の FT)。
+- ネイティブ (VRChat 本体の FT) がおすすめ。クラシック版も選べますが、同期パラメーターを 153 / 173 / 173 bit 使います。
 - キャリブレーションと Tune は保存されますが、アバターのリセットでは初期値に戻ります。
 - NULUの更新で顔のメッシュが変わると、対応版が必要です。
 
@@ -238,7 +238,7 @@ NULU 1.0 / 1.01、VRChat SDK (3.10.6 以降)、VRCFT (Steam 版、メインで�
 
 ### 技術的な詳細
 
-- 負荷の測り方: Unity 上で彼女の FX と完成した FX を比較、10 フレームの実行を繰り返した最速値 (2026-11-27)。誤差は約 15%。
+- 負荷の測り方: Unity 上で彼女の FX と完成した FX を比較、10 フレームの実行を繰り返した最速値 (2026-11-28)。誤差は約 15%。
 - 顔のメッシュ 10,914 頂点。NULU 1.0 / 1.01 で確認。
 - デルタ法線はゼロ: 彼女の顔の陰影がきれいに保たれます。
 - 舌: 4 本のボーンのポーズを焼き込み。横への動きは「出した舌」+方向の差分なので、途中で舌が引っ込みません。
