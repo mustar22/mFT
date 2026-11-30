@@ -6,7 +6,7 @@
 
 <p align="center">mFT v2.0.0-native for <b>Suara by Shiy0_ (S2K/GLS)</b></p>
 
-<p align="center"></p>
+<p align="center"><a href="https://mustarlabs.booth.pm/items/9260050">mFT on BOOTH</a> · <a href="https://booth.pm/en/items/8538208">Suara by Shiy0_</a> · <a href="https://youtu.be/2JfWY30tOhY">Demo video</a></p>
 
 ## Expressions
 
@@ -118,7 +118,7 @@ mFT runs on my own template, written from scratch, for people who want a wider t
 |---|---|
 | Light / Mid / Full | Three ways to set up the installer, in this order: Light (no calibration, no debug panel), Mid (the default ticks), Full (everything on: wrist button). Every number below follows this order. |
 | You 0.47 / 0.98 / 0.94 ms, viewers 0.48 / 0.91 / 0.92 ms | Extra cost per frame. Her own FX is about 0.08 ms. |
-| Her own 47 / 256, FT 10 / 29 / 29 | Synced parameters, counted apart (patcher defaults). The face itself is 0 bits. |
+| Her own 47 / 256, FT 10 / 30 / 30 | Synced parameters, counted apart (patcher defaults). The face itself is 0 bits. |
 | 98 shapes + her 650 | 73 for FT, 25 viseme copies (35%, teeth held still). None of her shapes are removed. |
 | Tongue: 3 stages + 8 directions + taco roll | Diagonals posed by hand. It follows the mouth left and right, and the mouth follows it. |
 | Package 2.49 MB | Difference data only. No avatar data inside. |
@@ -145,7 +145,7 @@ mFT runs on my own template, written from scratch, for people who want a wider t
 ### Cons
 
 - Suara only. Tested on PC, Quest is untested.
-- Native (VRChat's built-in FT) is recommended. Classic is there too, but it uses 153 / 173 / 173 synced bits.
+- Native (VRChat's built-in FT) is recommended. Classic is there too, but it uses 153 / 176 / 176 synced bits.
 - Calibration and Tune are saved, but Reset Avatar puts them back to default.
 - If a Suara update changes her face mesh, an updated version is needed.
 
@@ -181,7 +181,7 @@ Suara 1.0, VRChat SDK (3.10.6 or newer), VRCFT (Steam version, main or beta bran
 - 頬染め、涙、汗のオーバーレイも顔の動きについていきます。
 - 手で作り込んだ部分がたくさん: 3 段階の舌と手で付けた斜め方向、閉じた目の補正、閉じた歯並び、視線についてくるまぶた、表情に反応する耳。下の一覧をどうぞ。
 - ボタンひとつで導入。元のファイルには触りません。
-- Suara本体とフェイストラッキング機器は含まれません。
+- すあら本体とフェイストラッキング機器は含まれません。
 
 mFT はゼロから作った独自テンプレートで、より幅広いツールと豊かな表現力を求める人のための選択肢です。
 
@@ -191,7 +191,7 @@ mFT はゼロから作った独自テンプレートで、より幅広いツー�
 |---|---|
 | ライト / ミドル / フル | 導入画面の選び方 3 通り、この順番: ライト (キャリブレーションとデバッグパネルなし)、ミドル (最初からのチェック)、フル (すべてオン: 手首ボタン)。下の数字もすべてこの順番。 |
 | 自分 0.47 / 0.98 / 0.94 ms、他の人 0.48 / 0.91 / 0.92 ms | 1 フレームあたりの追加負荷。彼女自身の FX は約 0.08 ms。 |
-| 彼女自身 47 / 256、FT 10 / 29 / 29 | 同期パラメーターは別々に数えます (パッチャーの初期設定)。顔の動き自体は 0 bit。 |
+| 彼女自身 47 / 256、FT 10 / 30 / 30 | 同期パラメーターは別々に数えます (パッチャーの初期設定)。顔の動き自体は 0 bit。 |
 | シェイプ 98 個 + 彼女の 650 個 | 73 個は FT 用、25 個はビゼーム (35%、歯は動かさない)。彼女のシェイプは 1 つも消しません。 |
 | 舌 3 段階 + 8 方向 + タコ巻き | 斜めは手で付けたポーズ。口の左右についていき、口も舌の方向についていきます。 |
 | パッケージ 2.49 MB | 差分データのみ。アバター本体のデータは入っていません。 |
@@ -217,10 +217,10 @@ mFT はゼロから作った独自テンプレートで、より幅広いツー�
 
 ### 弱点
 
-- Suara専用。PC で確認、Quest は未検証。
-- ネイティブ (VRChat 本体の FT) がおすすめ。クラシック版も選べますが、同期パラメーターを 153 / 173 / 173 bit 使います。
+- すあら専用。PC で確認、Quest は未検証。
+- ネイティブ (VRChat 本体の FT) がおすすめ。クラシック版も選べますが、同期パラメーターを 153 / 176 / 176 bit 使います。
 - キャリブレーションと Tune は保存されますが、アバターのリセットでは初期値に戻ります。
-- Suaraの更新で顔のメッシュが変わると、対応版が必要です。
+- すあらの更新で顔のメッシュが変わると、対応版が必要です。
 
 ### 必要なもの
 
