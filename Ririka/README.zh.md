@@ -109,6 +109,15 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 
 </details>
 
+<details><summary>Emotes and auto effects (6)</summary>
+
+<table>
+<tr><td align="center"><img src="expressions/Auto_Tears.webp" width="200" loading="lazy"><br><sub>Auto: tears on a frown</sub></td><td align="center"><img src="expressions/Auto_Gloom.webp" width="200" loading="lazy"><br><sub>Auto: gloom lines on a frown with lowered brows</sub></td><td align="center"><img src="expressions/Auto_Blush.webp" width="200" loading="lazy"><br><sub>Auto: blush on a smile</sub></td><td align="center"><img src="expressions/Auto_StarEyes.webp" width="200" loading="lazy"><br><sub>Auto: star eyes on an open smile</sub></td></tr>
+<tr><td align="center"><img src="expressions/Auto_Squeeze.webp" width="200" loading="lazy"><br><sub>Auto: squeezed eyes, brows down + eyes shut</sub></td><td align="center"><img src="expressions/Auto_Swirl.webp" width="200" loading="lazy"><br><sub>Auto: swirl eyes on a frown with the lower lip down</sub></td></tr>
+</table>
+
+</details>
+
 ## 中文
 
 ### 简介
@@ -127,7 +136,7 @@ mFT 使用我从零编写的模板，是给想要更丰富工具和更强表现�
 |---|---|
 | 轻量 / 中等 / 完整 | 安装器的三种设置，按此顺序: 轻量 (无校准、无调试面板)、中等 (默认勾选)、完整 (全部开启: 手腕按钮)。下面的数字都按这个顺序。 |
 | 自己 0.46 / 0.73 / 0.71 ms，其他人 0.43 / 0.70 / 0.71 ms | 每帧的额外开销。她自己的 FX 约 0.18 ms。 |
-| 她自己 156 / 256，FT 10 / 28 / 28 | 同步参数分开计算 (安装器默认)。脸部动作本身 0 bit。 |
+| 她自己 156 / 256，FT 10 / 29 / 29 | 同步参数分开计算 (安装器默认)。脸部动作本身 0 bit。 |
 | 100 个形态键 + 她的 718 个 | 85 个用于 FT，15 个口型副本 (35%)。不删除她的任何形态键。 |
 | 舌头 12 个姿势 | 分 3 段伸出、上、下、左、右、4 个斜向、卷成塔可。舌头往旁边时嘴巴会跟着动。 |
 | 安装包 2.23 MB | 仅差分数据，不含模型数据。 |
@@ -145,6 +154,7 @@ mFT 使用我从零编写的模板，是给想要更丰富工具和更强表现�
 - 嘴：平时上牙稳稳地合在下牙上。舌头往旁边伸时，嘴也会跟过去。
 - 舌头：4 个斜向各有专门的形状，弯曲干净，往旁边移动也是直线。
 - 透过刘海的眉毛、透过刘海的眼睛 (选项，默认关闭)：眉毛、睫毛和眼睛会透过刘海显示。0 bit。
+- 自动表情 (选项，默认关闭，Extras > Emotes > Auto effects；在安装器里选择要哪些)：撇嘴时流泪，撇嘴加皱眉时出现阴沉线，微笑时脸红，张嘴笑时星星眼，皱眉加闭眼时 ><，撇嘴加下唇下拉时转圈眼。1 bit。
 
 ### 模型上的变化
 

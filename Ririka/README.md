@@ -109,6 +109,15 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 
 </details>
 
+<details><summary>Emotes and auto effects (6)</summary>
+
+<table>
+<tr><td align="center"><img src="expressions/Auto_Tears.webp" width="200" loading="lazy"><br><sub>Auto: tears on a frown</sub></td><td align="center"><img src="expressions/Auto_Gloom.webp" width="200" loading="lazy"><br><sub>Auto: gloom lines on a frown with lowered brows</sub></td><td align="center"><img src="expressions/Auto_Blush.webp" width="200" loading="lazy"><br><sub>Auto: blush on a smile</sub></td><td align="center"><img src="expressions/Auto_StarEyes.webp" width="200" loading="lazy"><br><sub>Auto: star eyes on an open smile</sub></td></tr>
+<tr><td align="center"><img src="expressions/Auto_Squeeze.webp" width="200" loading="lazy"><br><sub>Auto: squeezed eyes, brows down + eyes shut</sub></td><td align="center"><img src="expressions/Auto_Swirl.webp" width="200" loading="lazy"><br><sub>Auto: swirl eyes on a frown with the lower lip down</sub></td></tr>
+</table>
+
+</details>
+
 ## English
 
 ### In short
@@ -129,7 +138,7 @@ mFT runs on my own template, written from scratch, for people who want a wider t
 |---|---|
 | Light / Mid / Full | Three ways to set up the installer, in this order: Light (no calibration, no debug panel), Mid (the default ticks), Full (everything on: wrist button). Every number below follows this order. |
 | You 0.46 / 0.73 / 0.71 ms, viewers 0.43 / 0.70 / 0.71 ms | Extra cost per frame. Her own FX is about 0.18 ms. |
-| Her own 156 / 256, FT 10 / 28 / 28 | Synced parameters, counted apart (patcher defaults). The face itself is 0 bits. |
+| Her own 156 / 256, FT 10 / 29 / 29 | Synced parameters, counted apart (patcher defaults). The face itself is 0 bits. |
 | 100 shapes + her 718 | 85 for FT, 15 viseme copies (35%). None of her shapes are removed. |
 | Tongue: 12 poses | Out in 3 steps, up, down, left, right, 4 diagonals, taco. Her mouth follows the tongue to the side. |
 | Package 2.23 MB | Difference data only. No avatar data inside. |
@@ -147,6 +156,7 @@ mFT runs on my own template, written from scratch, for people who want a wider t
 - Mouth: at rest her upper teeth close firmly on the lower ones. When the tongue goes to the side, her mouth goes with it.
 - Tongue: each of the 4 diagonals is its own shape, so the bend stays clean, and going to the side is a straight move.
 - Brows through bangs and eyes through bangs (options, off by default): her brows, lashes and eyes show through the front hair. 0 bits.
+- Auto effects (option, off by default, Extras > Emotes > Auto effects; pick which ones in the installer): tears on a frown, gloom lines on a frown with lowered brows, blush on a smile, star eyes on an open smile, squeezed eyes (><) with brows down and eyes shut, swirl eyes on a frown with the lower lip down. 1 bit.
 
 ### What changes on your avatar
 
@@ -204,7 +214,7 @@ mFT はゼロから作った独自テンプレートで、より幅広いツー�
 |---|---|
 | ライト / ミドル / フル | 導入画面の選び方 3 通り、この順番: ライト (キャリブレーションとデバッグパネルなし)、ミドル (最初からのチェック)、フル (すべてオン: 手首ボタン)。下の数字もすべてこの順番。 |
 | 自分 0.46 / 0.73 / 0.71 ms、他の人 0.43 / 0.70 / 0.71 ms | 1 フレームあたりの追加負荷。彼女自身の FX は約 0.18 ms。 |
-| 彼女自身 156 / 256、FT 10 / 28 / 28 | 同期パラメーターは別々に数えます (パッチャーの初期設定)。顔の動き自体は 0 bit。 |
+| 彼女自身 156 / 256、FT 10 / 29 / 29 | 同期パラメーターは別々に数えます (パッチャーの初期設定)。顔の動き自体は 0 bit。 |
 | シェイプ 100 個 + 彼女の 718 個 | 85 個は FT 用、15 個はビゼーム (35%)。彼女のシェイプは 1 つも消しません。 |
 | 舌 12 ポーズ | 3 段階で出す、上下左右、斜め 4 つ、タコス (丸める)。舌を横に動かすと口もついていきます。 |
 | パッケージ 2.23 MB | 差分データのみ。アバター本体のデータは入っていません。 |
@@ -222,6 +232,7 @@ mFT はゼロから作った独自テンプレートで、より幅広いツー�
 - 口: 普段は上の歯が下の歯にしっかり閉じています。舌を横に出すと口もそちらへ動きます。
 - 舌: 斜め 4 方向はそれぞれ専用の形なので曲がり方がきれいで、横への動きもまっすぐです。
 - 前髪越しの眉、前髪越しの目 (オプション、最初はオフ): 眉、まつげ、目が前髪から透けて見えます。0 bit。
+- オート表情 (オプション、最初はオフ、Extras > Emotes > Auto effects。どれを入れるかはインストーラーで選べます): への字口で涙、への字口+眉下げでガーン線、笑顔で頬染め、口を開けた笑顔で星目、眉下げ+目を閉じると ><、への字口+下唇下げでぐるぐる目。1 bit。
 
 ### アバターで変わること
 
