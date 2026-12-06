@@ -6,7 +6,7 @@
 
 <p align="center">mFT v2.0.0-native for <b>Ririka by Paryi (IKUSIA)</b></p>
 
-<p align="center"><a href="https://mustarlabs.booth.pm/items/9317309">mFT on BOOTH</a> · <a href="https://booth.pm/en/items/6373683">Ririka by Paryi (IKUSIA)</a></p>
+<p align="center"><a href="https://mustarlabs.booth.pm/items/9317309">mFT on BOOTH</a> · <a href="https://booth.pm/en/items/6373683">Ririka by Paryi (IKUSIA)</a> · <a href="https://youtu.be/RE-VjjR-kVw">Demo video</a></p>
 
 <p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
 
