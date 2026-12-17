@@ -4,9 +4,9 @@
 
 <h1 align="center">Rurune Face Tracking</h1>
 
-<p align="center">mFT 2.5 for <b>Rurune by Paryi (IKUSIA)</b></p>
+<p align="center">mFT 2.5.1 for <b>Rurune by Paryi (IKUSIA)</b></p>
 
-<p align="center"><a href="https://booth.pm/en/items/5957830">Rurune by Paryi (IKUSIA)</a></p>
+<p align="center"><a href="https://mustarlabs.booth.pm/items/9424596">mFT on BOOTH</a> · <a href="https://booth.pm/en/items/5957830">Rurune by Paryi (IKUSIA)</a> · <a href="https://youtu.be/EsCuJ4AD7KY">Demo video</a></p>
 
 <p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
 
@@ -136,6 +136,12 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 <tr><td align="center"><img src="expressions/BrowDownLeft.webp" width="200" loading="lazy"><br><sub>BrowDown (right)</sub></td><td align="center"><img src="expressions/BrowDownRight.webp" width="200" loading="lazy"><br><sub>BrowDown (left)</sub></td><td align="center"><img src="expressions/BrowPinchLeft.webp" width="200" loading="lazy"><br><sub>BrowPinch (right)</sub></td><td align="center"><img src="expressions/BrowPinchRight.webp" width="200" loading="lazy"><br><sub>BrowPinch (left)</sub></td></tr>
 </table>
 </details>
+
+> **Mustard Awards**  
+> **Rurune: 7.0 / 10 mustard cans.**  
+> How well the model behaved on the way to face tracking. Higher is better.  
+> Plus: the eyes: clean and comfortable to move, and decent shapes to start from.  
+> Minus: expression readability. Her lips are very subtle, so the mouth is hard to make out, and a lot of the work went through the wireframe. The tongue could use more verts.
 
 ## Debug panel
 
