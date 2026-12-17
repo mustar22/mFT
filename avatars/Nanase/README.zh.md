@@ -4,9 +4,9 @@
 
 <h1 align="center">Nanase Face Tracking</h1>
 
-<p align="center">mFT 2.5 for <b>Nanase Noir by ステラー工房 (steller labo)</b></p>
+<p align="center">mFT 2.5.1 for <b>Nanase Noir by ステラー工房 (steller labo)</b></p>
 
-<p align="center"><a href="https://steller.booth.pm/items/5827815">Nanase Noir by ステラー工房 (steller labo)</a></p>
+<p align="center"><a href="https://mustarlabs.booth.pm/items/8729925">mFT on BOOTH</a> · <a href="https://steller.booth.pm/items/5827815">Nanase Noir by ステラー工房 (steller labo)</a></p>
 
 <p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
 
@@ -136,6 +136,12 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 <tr><td align="center"><img src="expressions/BrowDownLeft.webp" width="200" loading="lazy"><br><sub>BrowDown (right)</sub></td><td align="center"><img src="expressions/BrowDownRight.webp" width="200" loading="lazy"><br><sub>BrowDown (left)</sub></td><td align="center"><img src="expressions/BrowPinchLeft.webp" width="200" loading="lazy"><br><sub>BrowPinch (right)</sub></td><td align="center"><img src="expressions/BrowPinchRight.webp" width="200" loading="lazy"><br><sub>BrowPinch (left)</sub></td></tr>
 </table>
 </details>
+
+> **Mustard Awards**  
+> **Nanase: 7.5 / 10 mustard cans.**  
+> How well the model behaved on the way to face tracking. Higher is better.  
+> Plus: excellent eyes and brows, and a very light parameter footprint.  
+> Minus: the mouth is average and needed real correction, and the tongue is thin.
 
 ## 调试面板
 

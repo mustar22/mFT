@@ -4,9 +4,9 @@
 
 <h1 align="center">Rumoka Face Tracking</h1>
 
-<p align="center">mFT 2.5 for <b>Rumoka by ナベラ (Vault 6)</b></p>
+<p align="center">mFT 2.5.1 for <b>Rumoka by ナベラ (Vault 6)</b></p>
 
-<p align="center"><a href="https://narynn.booth.pm/items/8495741">Rumoka by ナベラ (Vault 6)</a></p>
+<p align="center"><a href="https://mustarlabs.booth.pm/items/8754716">mFT on BOOTH</a> · <a href="https://narynn.booth.pm/items/8495741">Rumoka by ナベラ (Vault 6)</a></p>
 
 <p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
 
@@ -137,6 +137,12 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 <tr><td align="center"><img src="expressions/BrowDownLeft.webp" width="200" loading="lazy"><br><sub>BrowDown (right)</sub></td><td align="center"><img src="expressions/BrowDownRight.webp" width="200" loading="lazy"><br><sub>BrowDown (left)</sub></td><td align="center"><img src="expressions/BrowPinchLeft.webp" width="200" loading="lazy"><br><sub>BrowPinch (right)</sub></td><td align="center"><img src="expressions/BrowPinchRight.webp" width="200" loading="lazy"><br><sub>BrowPinch (left)</sub></td></tr>
 </table>
 </details>
+
+> **Mustard Awards**  
+> **Rumoka: 7.0 / 10 mustard cans.**  
+> How well the model behaved on the way to face tracking. Higher is better.  
+> Plus: a big, usable shape library: clean lip muscles apart from the jaw, an authored tongue, per-side everything, real eye bones.  
+> Minus: some shapes behave differently combined than alone, so the build took extra work.
 
 ## Debug panel
 
