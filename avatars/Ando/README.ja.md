@@ -8,21 +8,6 @@
 
 <p align="center"><a href="https://nanka-tsukurouyo.booth.pm/">Ando by せう (なんか作ろうよ)</a></p>
 
-## シェイプエディター
-
-<p align="center"><img src="shape_editor.jpg" width="900"><br><sub>シェイプエディター + Tongue Poser + Eye Poser (杏藤)</sub></p>
-
-あなたの表情で、彼女らしく。気に入らなければ、自分で直せます
-
-**Tools > mustar > Ando FT > Shape Editor** を開いて、上でパッチ済みのアバターを選びます。
-
-1. 左: FT シェイプにチェック (反対側も一緒に選べます)
-2. 真ん中: 彼女の元のシェイプ。**+** で混ぜて、スライダーで強さを調整
-3. **Eyes...** で Eye Poser (目の動く範囲)、**Tongue...** で Tongue Poser (ボーンで舌をポーズして Record)
-4. **Save profile / Load profile** で保存と読み込み、**Reset to Mustar's default shapes** で元に戻せます。全部 Ctrl+Z で戻せます
-
-まだできないこと: ビセームの編集、補正シェイプ (2つの動きが重なった時の修正) を簡単に作ること。どちらもこれからしっかり作り込みます。
-
 ## Expressions
 
 FT shapes, each looping 0 → 1 → 0. Left and right are as you look at the avatar (its own left shows on your right).  
@@ -139,6 +124,33 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 <tr><td align="center"><img src="expressions/BrowDownLeft.webp" width="200" loading="lazy"><br><sub>BrowDown (right)</sub></td><td align="center"><img src="expressions/BrowDownRight.webp" width="200" loading="lazy"><br><sub>BrowDown (left)</sub></td><td align="center"><img src="expressions/BrowPinchLeft.webp" width="200" loading="lazy"><br><sub>BrowPinch (right)</sub></td><td align="center"><img src="expressions/BrowPinchRight.webp" width="200" loading="lazy"><br><sub>BrowPinch (left)</sub></td></tr>
 </table>
 </details>
+
+## 前髪越し
+
+オプション (最初はオフ)。シェイプエディターの See-through bangs で前髪を選ぶと、眉・目・まつげが前髪から透けて見えます。
+
+<p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
+
+<p align="center"><img src="bangs_three_quarter.jpg" width="800"><br><sub>Through bangs, 3/4 view · 斜め</sub></p>
+
+<p align="center"><img src="bangs_side.jpg" width="800"><br><sub>Through bangs, side view · 横</sub></p>
+
+<p align="center"><img src="bangs_above.jpg" width="800"><br><sub>Through bangs, from above · 上から</sub></p>
+
+## シェイプエディター
+
+<p align="center"><img src="shape_editor.jpg" width="900"><br><sub>シェイプエディター + Tongue Poser + Eye Poser (杏藤)</sub></p>
+
+あなたの表情で、彼女らしく。気に入らなければ、自分で直せます
+
+**Tools > mustar > Ando FT > Shape Editor** を開いて、上でパッチ済みのアバターを選びます。
+
+1. 左: FT シェイプにチェック (反対側も一緒に選べます)
+2. 真ん中: 彼女の元のシェイプ。**+** で混ぜて、スライダーで強さを調整
+3. **Eyes...** で Eye Poser (目の動く範囲)、**Tongue...** で Tongue Poser (ボーンで舌をポーズして Record)
+4. **Save profile / Load profile** で保存と読み込み、**Reset to Mustar's default shapes** で元に戻せます。全部 Ctrl+Z で戻せます
+
+まだできないこと: ビセームの編集、補正シェイプ (2つの動きが重なった時の修正) を簡単に作ること。どちらもこれからしっかり作り込みます。
 
 ## デバッグパネル
 

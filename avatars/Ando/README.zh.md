@@ -8,14 +8,6 @@
 
 <p align="center"><a href="https://nanka-tsukurouyo.booth.pm/">Ando by せう (なんか作ろうよ)</a></p>
 
-## Shape Editor
-
-<p align="center"><img src="shape_editor.jpg" width="900"><br><sub>Shape Editor + Tongue Poser + Eye Poser (Ando)</sub></p>
-
-**Tools > mustar > Ando FT > Shape Editor**，在上方选择打过补丁的模型。左边勾选 FT 形态，中间按 **+** 混入她自己的形态并用滑块调强度。**Eyes...** 打开 Eye Poser，**Tongue...** 打开 Tongue Poser。可以保存/读取配置，一键恢复 Mustar 的默认形态，全部可以 Ctrl+Z。
-
-暂时还不行: 不能编辑口型 (visemes)，制作修正形态还不够简单直观。这两点之后会重点改进。
-
 ## Expressions
 
 FT shapes, each looping 0 → 1 → 0. Left and right are as you look at the avatar (its own left shows on your right).  
@@ -132,6 +124,26 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 <tr><td align="center"><img src="expressions/BrowDownLeft.webp" width="200" loading="lazy"><br><sub>BrowDown (right)</sub></td><td align="center"><img src="expressions/BrowDownRight.webp" width="200" loading="lazy"><br><sub>BrowDown (left)</sub></td><td align="center"><img src="expressions/BrowPinchLeft.webp" width="200" loading="lazy"><br><sub>BrowPinch (right)</sub></td><td align="center"><img src="expressions/BrowPinchRight.webp" width="200" loading="lazy"><br><sub>BrowPinch (left)</sub></td></tr>
 </table>
 </details>
+
+## 透过刘海
+
+可选 (默认关闭)。在 Shape Editor 的 See-through bangs 里选择她的刘海，眉毛、眼睛和睫毛就会透出来。
+
+<p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
+
+<p align="center"><img src="bangs_three_quarter.jpg" width="800"><br><sub>Through bangs, 3/4 view · 斜め</sub></p>
+
+<p align="center"><img src="bangs_side.jpg" width="800"><br><sub>Through bangs, side view · 横</sub></p>
+
+<p align="center"><img src="bangs_above.jpg" width="800"><br><sub>Through bangs, from above · 上から</sub></p>
+
+## Shape Editor
+
+<p align="center"><img src="shape_editor.jpg" width="900"><br><sub>Shape Editor + Tongue Poser + Eye Poser (Ando)</sub></p>
+
+**Tools > mustar > Ando FT > Shape Editor**，在上方选择打过补丁的模型。左边勾选 FT 形态，中间按 **+** 混入她自己的形态并用滑块调强度。**Eyes...** 打开 Eye Poser，**Tongue...** 打开 Tongue Poser。可以保存/读取配置，一键恢复 Mustar 的默认形态，全部可以 Ctrl+Z。
+
+暂时还不行: 不能编辑口型 (visemes)，制作修正形态还不够简单直观。这两点之后会重点改进。
 
 ## 调试面板
 

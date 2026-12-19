@@ -8,21 +8,6 @@
 
 <p align="center"><a href="https://nanka-tsukurouyo.booth.pm/">Ando by せう (なんか作ろうよ)</a></p>
 
-## Shape Editor
-
-<p align="center"><img src="shape_editor.jpg" width="900"><br><sub>Shape Editor + Tongue Poser + Eye Poser, on Ando</sub></p>
-
-Your face, her style. And if you don't like mine, fix it yourself.
-
-**Tools > mustar > Ando FT > Shape Editor**, then pick your patched avatar at the top.
-
-1. Left: tick an FT shape (its other side can join).
-2. Middle: her own shapes. Press **+** to mix one in, move the slider to set how strong.
-3. **Eyes...** opens the Eye Poser (how far the eyes go). **Tongue...** opens the Tongue Poser (pose the tongue with bones, press Record).
-4. **Save profile / Load profile** to keep your edits, **Reset to Mustar's default shapes** to go back. Ctrl+Z undoes everything.
-
-Not there yet: visemes can't be edited, and making correctives (fixes for two moves stacking) isn't simple or intuitive yet. Both will be heavily worked on.
-
 ## Expressions
 
 FT shapes, each looping 0 → 1 → 0. Left and right are as you look at the avatar (its own left shows on your right).  
@@ -139,6 +124,33 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 <tr><td align="center"><img src="expressions/BrowDownLeft.webp" width="200" loading="lazy"><br><sub>BrowDown (right)</sub></td><td align="center"><img src="expressions/BrowDownRight.webp" width="200" loading="lazy"><br><sub>BrowDown (left)</sub></td><td align="center"><img src="expressions/BrowPinchLeft.webp" width="200" loading="lazy"><br><sub>BrowPinch (right)</sub></td><td align="center"><img src="expressions/BrowPinchRight.webp" width="200" loading="lazy"><br><sub>BrowPinch (left)</sub></td></tr>
 </table>
 </details>
+
+## See-through bangs
+
+Optional, off by default. Pick her front hair in the Shape Editor (See-through bangs) and her brows, eyes and lashes show through.
+
+<p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
+
+<p align="center"><img src="bangs_three_quarter.jpg" width="800"><br><sub>Through bangs, 3/4 view · 斜め</sub></p>
+
+<p align="center"><img src="bangs_side.jpg" width="800"><br><sub>Through bangs, side view · 横</sub></p>
+
+<p align="center"><img src="bangs_above.jpg" width="800"><br><sub>Through bangs, from above · 上から</sub></p>
+
+## Shape Editor
+
+<p align="center"><img src="shape_editor.jpg" width="900"><br><sub>Shape Editor + Tongue Poser + Eye Poser, on Ando</sub></p>
+
+Your face, her style. And if you don't like mine, fix it yourself.
+
+**Tools > mustar > Ando FT > Shape Editor**, then pick your patched avatar at the top.
+
+1. Left: tick an FT shape (its other side can join).
+2. Middle: her own shapes. Press **+** to mix one in, move the slider to set how strong.
+3. **Eyes...** opens the Eye Poser (how far the eyes go). **Tongue...** opens the Tongue Poser (pose the tongue with bones, press Record).
+4. **Save profile / Load profile** to keep your edits, **Reset to Mustar's default shapes** to go back. Ctrl+Z undoes everything.
+
+Not there yet: visemes can't be edited, and making correctives (fixes for two moves stacking) isn't simple or intuitive yet. Both will be heavily worked on.
 
 ## Debug panel
 
