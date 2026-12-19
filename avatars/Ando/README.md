@@ -6,7 +6,7 @@
 
 <p align="center">mFT 2.5.1 for <b>Ando by せう (なんか作ろうよ)</b></p>
 
-<p align="center"><a href="https://nanka-tsukurouyo.booth.pm/">Ando by せう (なんか作ろうよ)</a></p>
+<p align="center"><a href="https://mustarlabs.booth.pm/items/9445280">mFT on BOOTH</a> · <a href="https://nanka-tsukurouyo.booth.pm/">Ando by せう (なんか作ろうよ)</a> · <a href="https://youtu.be/QbpVYGTESG8">Demo video</a></p>
 
 ## Expressions
 
