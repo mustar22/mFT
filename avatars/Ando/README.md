@@ -127,7 +127,7 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 
 ## See-through bangs
 
-Optional, off by default. Pick her front hair in the Shape Editor (See-through bangs) and her brows, eyes and lashes show through.
+Optional, off by default. Pick her front hair in the Shape Editor (See-through bangs) and her brows, eyes and lashes show through. Using a custom hair? The Shape Editor lets you pick your own bangs too (WIP, may not work properly yet).
 
 <p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
 

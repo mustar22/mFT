@@ -127,7 +127,7 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 
 ## 前髪越し
 
-オプション (最初はオフ)。シェイプエディターの See-through bangs で前髪を選ぶと、眉・目・まつげが前髪から透けて見えます。
+オプション (最初はオフ)。シェイプエディターの See-through bangs で前髪を選ぶと、眉・目・まつげが前髪から透けて見えます。カスタムの髪でも、シェイプエディターで自分の前髪を選べます (WIP、うまく動かない場合があります)。
 
 <p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
 

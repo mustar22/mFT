@@ -127,7 +127,7 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 
 ## 透过刘海
 
-可选 (默认关闭)。在 Shape Editor 的 See-through bangs 里选择她的刘海，眉毛、眼睛和睫毛就会透出来。
+可选 (默认关闭)。在 Shape Editor 的 See-through bangs 里选择她的刘海，眉毛、眼睛和睫毛就会透出来。用自定义头发? Shape Editor 也可以选择你自己的刘海 (WIP，可能还不能正常工作)。
 
 <p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
 
