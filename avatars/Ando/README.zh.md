@@ -112,7 +112,7 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 
 <table>
 <tr><td align="center"><img src="expressions/Auto_Tears.webp" width="200" loading="lazy"><br><sub>Auto: tears on a frown</sub></td><td align="center"><img src="expressions/Auto_Gloom.webp" width="200" loading="lazy"><br><sub>Auto: gloom lines on a frown with lowered brows</sub></td><td align="center"><img src="expressions/Auto_Blush.webp" width="200" loading="lazy"><br><sub>Auto: blush on a smile</sub></td><td align="center"><img src="expressions/Auto_Swirl.webp" width="200" loading="lazy"><br><sub>Auto: swirl eyes on a frown with the lower lip down</sub></td></tr>
-<tr><td align="center"><img src="expressions/Emote_Sweat.webp" width="200" loading="lazy"><br><sub>Emote: sweat</sub></td><td align="center"><img src="expressions/Emote_WateryEyes.webp" width="200" loading="lazy"><br><sub>Emote: watery eyes</sub></td><td align="center"><img src="expressions/Emote_Drool.webp" width="200" loading="lazy"><br><sub>Emote: drool</sub></td><td align="center"><img src="expressions/Emote_Nosebleed.webp" width="200" loading="lazy"><br><sub>Emote: nosebleed</sub></td></tr>
+<tr><td align="center"><img src="expressions/Emote_Sweat.webp" width="200" loading="lazy"><br><sub>Emote: sweat (close-up)</sub></td><td align="center"><img src="expressions/Emote_WateryEyes.webp" width="200" loading="lazy"><br><sub>Emote: watery eyes (close-up, bangs and glasses hidden)</sub></td><td align="center"><img src="expressions/Emote_Drool.webp" width="200" loading="lazy"><br><sub>Emote: drool (close-up)</sub></td><td align="center"><img src="expressions/Emote_Nosebleed.webp" width="200" loading="lazy"><br><sub>Emote: nosebleed</sub></td></tr>
 </table>
 
 </details>
