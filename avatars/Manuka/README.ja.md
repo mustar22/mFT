@@ -4,17 +4,11 @@
 
 <h1 align="center">Manuka Face Tracking</h1>
 
-<p align="center">mFT 2.5 for <b>Manuka by ジンゴ (STUDIO JINGO)</b></p>
+<p align="center">mFT 2.5.1 for <b>Manuka by ジンゴ (STUDIO JINGO)</b></p>
 
-<p align="center"><a href="https://booth.pm/en/items/5058077">Manuka by ジンゴ (STUDIO JINGO)</a></p>
+<p align="center"><sub>©ジンゴ</sub></p>
 
-<p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
-
-<p align="center"><img src="bangs_three_quarter.jpg" width="800"><br><sub>Through bangs, 3/4 view · 斜め</sub></p>
-
-<p align="center"><img src="bangs_side.jpg" width="800"><br><sub>Through bangs, side view · 横</sub></p>
-
-<p align="center"><img src="bangs_above.jpg" width="800"><br><sub>Through bangs, from above · 上から</sub></p>
+<p align="center"><a href="https://booth.pm/en/items/9453530">mFT on BOOTH</a> · <a href="https://jingo1016.booth.pm/items/5058077">Manuka by ジンゴ (STUDIO JINGO)</a> · <a href="https://youtu.be/KJrvA5qx5cY">Demo video</a></p>
 
 ## Expressions
 
@@ -136,6 +130,37 @@ FT シェイプ (0 → 1 → 0)。左右は見ている人から見た向き。
 <tr><td align="center"><img src="expressions/BrowDownLeft.webp" width="200" loading="lazy"><br><sub>BrowDown (right)</sub></td><td align="center"><img src="expressions/BrowDownRight.webp" width="200" loading="lazy"><br><sub>BrowDown (left)</sub></td><td align="center"><img src="expressions/BrowPinchLeft.webp" width="200" loading="lazy"><br><sub>BrowPinch (right)</sub></td><td align="center"><img src="expressions/BrowPinchRight.webp" width="200" loading="lazy"><br><sub>BrowPinch (left)</sub></td></tr>
 </table>
 </details>
+
+## 前髪越し
+
+オプション (最初はオフ)。シェイプエディターの See-through bangs で前髪を選ぶと、眉・目・まつげが前髪から透けて見えます。カスタムの髪なら、シェイプエディターで前髪を選んでください。WIP なので壊れるかも。
+
+<p align="center"><img src="bangs_front.jpg" width="800"><br><sub>Brows, eyes and lashes through bangs, front (options, off by default. Left: stock, right: mFT) · 前髪越しの眉・目・まつげ (正面)</sub></p>
+
+<p align="center"><img src="bangs_three_quarter.jpg" width="800"><br><sub>Through bangs, 3/4 view · 斜め</sub></p>
+
+<p align="center"><img src="bangs_side.jpg" width="800"><br><sub>Through bangs, side view · 横</sub></p>
+
+<p align="center"><img src="bangs_above.jpg" width="800"><br><sub>Through bangs, from above · 上から</sub></p>
+
+## シェイプエディター
+
+<p align="center"><img src="shape_editor.jpg" width="900"><br><sub>シェイプエディター + Tongue Poser + Eye Poser (マヌカ)</sub></p>
+
+**Tools > mustar > Manuka FT > Shape Editor** を開いて、上でパッチ済みのアバターを選びます。
+
+1. 左: FT シェイプにチェック (反対側も一緒に選べます)
+2. 真ん中: 彼女の元のシェイプ。**+** で混ぜて、スライダーで強さを調整
+3. **Eyes...** で Eye Poser (目の動く範囲)、**Tongue...** で Tongue Poser (ボーンで舌をポーズして Record)
+4. **Save profile / Load profile** で保存と読み込み、**Reset to Mustar's default shapes** で元に戻せます。全部 Ctrl+Z で戻せます
+
+まだできないこと: ビセームの編集、補正シェイプ (2つの動きが重なった時の修正) を簡単に作ること。どちらもこれからしっかり作り込みます。
+
+> **Mustard Awards**  
+> **Manuka: 9.0 / 10 mustard cans.**  
+> How well the model behaved on the way to face tracking. Higher is better.  
+> Plus: no real weak spots: clean, well-made shapes all round.  
+> Minus: her own shapes have a slightly lower edge count, so a few FT shapes needed extra care.
 
 ## デバッグパネル
 
