@@ -6,7 +6,7 @@
 
 <p align="center">mFT 2.5.1 for <b>Itachi 1.01</b> by ちゃかぽ (studio chakapo)</p>
 
-<p align="center"><a href="https://chakapo.booth.pm/items/9050854">Itachi on BOOTH</a></p>
+<p align="center"><a href="https://mustarlabs.booth.pm/items/9497728">mFT on BOOTH</a> · <a href="https://chakapo.booth.pm/items/9050854">Itachi by studio chakapo</a> · <a href="https://youtu.be/iPNohRxLjcE">Demo video</a></p>
 
 ## Expressions
 
